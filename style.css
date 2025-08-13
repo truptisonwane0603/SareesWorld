@@ -72,7 +72,7 @@ li {
 }
 
 a {
-  color: #646cff;
+  color: hsl(253, 100%, 70%);
   text-decoration: none;
   &:hover {
     color: #535bf2;
@@ -228,8 +228,8 @@ textarea:focus-visible {
 
 .section-navbar {
   width: 100%;
-  box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px,
-    rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+  box-shadow: #8b468e0d 0px 6px 24px 0px,
+    rgba(216, 210, 24, 0.08) 0px 0px 0px 1px;
 }
 
 .section-navbar .container {
@@ -242,6 +242,14 @@ textarea:focus-visible {
 .section-navbar img {
   width: 25%;
 }
+
+.section-common--subheading{
+  font-style:normal;
+  font-variant: unset;
+  font-display: (--anchorColor);
+}
+
+
 
 .section-navbar .navbar ul {
   display: flex;
@@ -287,11 +295,11 @@ main {
 
   background-image: linear-gradient(
     to top right,
-    #3d86fa,
-    #4484fb,
-    #679eff,
+    hsl(260, 59%, 54%)
+    hsl(75, 80%, 57%),
+    #b3a819,
     #b3d2ff,
-    #ebf3fe
+    #f01818
   );
 }
 
@@ -335,7 +343,7 @@ main .section-hero {
     letter-spacing: 0.2rem;
     font-size: 1.7rem;
     word-spacing: 0.2rem;
-    color: #003b99;
+    color: #973fa6;
     font-weight: 700;
   }
 
@@ -344,19 +352,20 @@ main .section-hero {
     line-height: 1.5;
     initial-letter: -0.2rem;
     text-transform: capitalize;
-    color: #003b99;
+    color: #99008c;
     font-family: "Jost";
   }
 
   & .hero-para {
     margin: 2rem 0 4.2rem 0;
-    color: white;
+    color: #190404;
+    font:caption;
   }
 }
 
 .section-hero img {
-  width: 100%;
-  height: auto;
+  width: 70%;
+  height: 70%;
   transform: scaleX(-1);
 }
 
